@@ -1,4 +1,5 @@
 Flask
-ollama
+gunicorn
+requests
 gspread
 google-auth
