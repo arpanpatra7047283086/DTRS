@@ -1,0 +1,4 @@
+Flask
+ollama
+gspread
+google-auth
